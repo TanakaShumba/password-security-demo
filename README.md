@@ -1,11 +1,17 @@
-# Password Security Demo (Educational)
+# password-security-demo
 
-Purpose: Demonstrates safe password hashing and optional strength scoring. This is NOT a password cracker.
+## Purpose
+Demonstrates password strength checks and security best practices.
 
-Files:
-- password_demo.py → run to test a password locally (no storage)
-- requirements.txt → optional dependency for zxcvbn
+## Features
+- Key features and functionalities of the project
 
-Usage:
-pip3 install -r requirements.txt
-python3 password_demo.py
+## Installation / Usage
+- How to install and run the project
+- Example usage if applicable
+
+## Tech Stack
+- Python, Libraries, Tools used
+
+## Notes
+- Any special notes or warnings
